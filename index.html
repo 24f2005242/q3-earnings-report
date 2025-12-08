@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Quarterly Earnings Report – Interactive Deck</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+  <!-- Reveal.js core CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/theme/black.css" id="theme">
+
+  <!-- Code syntax highlighting -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/plugin/highlight/monokai.css">
+
+  <style>
+    .subtitle {
+      font-size: 0.8em;
+      opacity: 0.8;
+      margin-top: 0.5em;
+    }
+  </style>
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Title slide -->
+    <section>
+      <h1>Quarterly Earnings Report</h1>
+      <p class="subtitle">Technical Consultant · Major Financial Institution</p>
+      <p class="subtitle">
+        Contact: <strong>24f2005242@ds.study.iitm.ac.in</strong>
+      </p>
+      <aside class="notes">
+        Welcome everyone. This deck demonstrates our modern, web-based presentation
+        capabilities using RevealJS, with interactivity, code, and financial math.
+      </aside>
+    </section>
+
+    <!-- Markdown slide (at least one slide in Markdown) -->
+    <section data-markdown>
+      <textarea data-template>
+## Key Highlights (Markdown Slide)
+
+- **Revenue growth:** 12.4% QoQ
+- **Net income:** ₹ 842 Cr  
+- **Cost-to-income ratio:** 42.1%
+- **RoE:** 15.8%
+
+Notes:
+- This slide is written entirely in Markdown.
+- GitHub Pages serves this deck as a static site.
+      </textarea>
+      <aside class="notes">
+        Call out that this slide is defined in Markdown inside the HTML,
+        which makes it easy to maintain directly from documentation.
+      </aside>
+    </section>
+
+    <!-- Fragments / animations -->
+    <section>
+      <h2>Drivers of Earnings – Stepwise Reveal</h2>
+      <ul>
+        <li class="fragment">Strong loan book growth in retail segment</li>
+        <li class="fragment">Improved NIMs due to better liability mix</li>
+        <li class="fragment">Lower credit costs vs. previous quarter</li>
+        <li class="fragment">Disciplined operating expense management</li>
+      </ul>
+      <aside class="notes">
+        Use the fragments to reveal each driver one by one,
+        keeping the audience focused on each point.
+      </aside>
+    </section>
+
+    <!-- Code sample with syntax highlighting -->
+    <section>
+      <h2>Sample Analytics Code (Python)</h2>
+      <pre><code class="language-python" data-trim data-noescape>
+import pandas as pd
+
+def earnings_per_share(net_income, shares_outstanding):
+    """
+    Basic EPS calculation.
+    net_income: Net income in currency units
+    shares_outstanding: Number of shares
+    """
+    return net_income / shares_outstanding
+
+net_income = 842_00_00_000  # example net income in paise
+shares = 500_000_000
+eps = earnings_per_share(net_income, shares)
+print(f"EPS: ₹{eps:.2f}")
+      </code></pre>
+      <aside class="notes">
+        Explain that this is a simplified EPS calculation. In production,
+        corporate actions, diluted shares, and adjustments are considered.
+      </aside>
+    </section>
+
+    <!-- Mathematical equations (financial formulas) -->
+    <section>
+      <h2>Financial Metrics – Formulas</h2>
+      <p>
+        Return on Equity (RoE):
+      </p>
+      <p>
+        \[
+          \text{RoE} = \frac{\text{Net Income}}{\text{Average Shareholders' Equity}}
+        \]
+      </p>
+      <p>
+        Net Interest Margin (NIM):
+      </p>
+      <p>
+        \[
+          \text{NIM} = \frac{\text{Interest Income} - \text{Interest Expense}}
+          {\text{Average Earning Assets}}
+        \]
+      </p>
+      <aside class="notes">
+        Walk through RoE and NIM definitions. Emphasize that these KPIs are
+        monitored every quarter and tied to our strategic targets.
+      </aside>
+    </section>
+
+    <!-- Closing slide -->
+    <section>
+      <h2>Questions &amp; Next Steps</h2>
+      <ul>
+        <li class="fragment">Deep-dive into segment-wise performance</li>
+        <li class="fragment">Scenario analysis for FY projections</li>
+        <li class="fragment">Follow-up workshop on analytics pipeline</li>
+      </ul>
+      <p class="subtitle fragment">
+        Contact: <strong>24f2005242@ds.study.iitm.ac.in</strong>
+      </p>
+      <aside class="notes">
+        Invite questions and propose follow-up working sessions
+        for stakeholders interested in the technical details.
+      </aside>
+    </section>
+
+  </div>
+</div>
+
+<!-- Reveal.js core JS -->
+<script src="https://unpkg.com/reveal.js/dist/reveal.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/markdown/markdown.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/highlight/highlight.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/math/math.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/notes/notes.js"></script>
+
+<script>
+  Reveal.initialize({
+    hash: true,
+    slideNumber: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath, RevealNotes ],
+    math: {
+      mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js',
+      tex: {
+        inlineMath: [['\\(','\\)']],
+        displayMath: [['\\[','\\]']]
+      }
+    }
+  });
+</script>
+</body>
+</html>
